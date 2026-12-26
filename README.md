@@ -90,7 +90,7 @@ is [marmantion16/hakios-xnu-kernel-avatrn](https://github.com/marmantion16/hakio
 Status: **no boot on `eqe` yet**. The hardware baseline, closest ports, UEFI/kernel plan,
 GPU/driver fit and Cargo crate imports are in [docs/eqe-plan.md](docs/eqe-plan.md), with pinned
 reference commits in [docs/eqe-refs.md](docs/eqe-refs.md). Per-phone status is on the
-[iOSOnAnd tracker](https://hackios.appaiproxy.com/device/eqe). All areas remain `unknown`
+[iOSOnAnd tracker](https://hackios.appaiproxy.com/device/motorola-edge-50-pro). All areas remain `unknown`
 until a build, log, photo or video on `eqe` proves them.
 
 ## Licence

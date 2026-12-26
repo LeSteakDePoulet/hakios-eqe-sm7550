@@ -86,9 +86,8 @@ Toolchain: Rust/`cargo` is not currently installed; install before `cargo check`
 
 ## 8. Tracker and first commit (after fork exists)
 
-- Ask once how tracker updates / release posts should go (`auto`, `ask`, `off` in `~/.config/iosonand/agent-prefs.json`).
-- `node ~/.local/share/iosonand/cli.mjs login` (gh logged in as `LeSteakDePoulet`), `repo-add OWNER/REPO --new-device "motorola edge 50 pro" --model eqe --soc "SM7550"`, `repo-lineage OWNER/REPO --base marmantion16/hakios-xnu-kernel-avatrn --relation fork-of`, plus `--relation uses` for `oosexgang/hakios-xnu-kernel`, `oosexgang/hakios-metal`, `rafsanbasunia/ios-garnet`, `sung12-png/hakios-avatrn`, `Project-Silicium/Mu-Silicium`.
-- `status-set` `boot`, `gpu`, `wifi`, `audio` as `in-progress` only, each with a public `--source`.
+- Done (2026-12-26): update/post preference `ask` in `~/.config/iosonand/agent-prefs.json` for `LeSteakDePoulet/hakios-eqe-sm7550 motorola-edge-50-pro`; scoped `TRACKER_TOKEN` from the owner's local key file (never committed or printed); `repo-add` created device `motorola-edge-50-pro` (`model eqe`, `soc SM7550`) and claimed `LeSteakDePoulet/hakios-eqe-sm7550` branch `port/eqe-sm7550`; `repo-lineage` recorded `derived-from` `marmantion16/hakios-xnu-kernel-avatrn` (kernel) and `uses` for `oosexgang/hakios-xnu-kernel`, `rafsanbasunia/ios-garnet` (gpu), `sung12-png/hakios-avatrn` (boot), `Project-Silicium/Mu-Silicium` (boot); `status-set motorola-edge-50-pro boot in-progress` with this doc as public source. All other areas remain `unknown`.
+- Future `status-set` calls on `gpu`, `wifi`, `audio`, `metal`, `gles` use `--repo LeSteakDePoulet/hakios-eqe-sm7550` and only move to `in-progress`/`works` with a public `--source` and observed evidence; `gpu-get motorola-edge-50-pro` before any `gpu-set`.
 - First commit installs `.claude/skills/iosonand-tracker/SKILL.md`, `.gitignore` (`.env`, `.env.*`, `cli.mjs`, `TRACKER_QUEUE.md`), and `AGENTS.md` with "## iOSOnAnd tracker" + language and crate-import rule. `gpu-get eqe` before any `gpu-set`. Always ask before uploading any image/video and before anything that wipes or flashes the device; never commit API keys, personal data or vendor firmware.
 
 ## 9. Unknowns

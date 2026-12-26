@@ -34,8 +34,8 @@ before rebooting into fastboot, and before uploading any image or video.
 
 ## iOSOnAnd tracker
 
-This port's per-phone status is on the iOSOnAnd tracker (https://hackios.appaiproxy.com/device/eqe),
-repo `LeSteakDePoulet/hakios-eqe-sm7550`, phone `eqe`.
+This port's per-phone status is on the iOSOnAnd tracker (https://hackios.appaiproxy.com/device/motorola-edge-50-pro),
+repo `LeSteakDePoulet/hakios-eqe-sm7550`, phone `motorola-edge-50-pro` (model `eqe`).
 Follow the `iosonand-tracker` skill (`.claude/skills/iosonand-tracker/SKILL.md`; latest at https://hackios.appaiproxy.com/SKILL.md):
 - keep `cli.mjs` outside the repo (`~/.local/share/iosonand/cli.mjs`) and read/verify its sha256 before running;
 - ask the user once how tracker updates and release posts should go (`auto`, `ask`, `off` in `~/.config/iosonand/agent-prefs.json`) and update after a phone boot or release as they chose;
