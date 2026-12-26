@@ -80,6 +80,19 @@ Requirements:
 
 More: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Motorola Edge 50 Pro (`eqe`)
+
+This fork targets the Motorola Edge 50 Pro (`eqe` / `eqe_ge`, XT2403-2; SM7550 / `crow`,
+Adreno 720, 1220x2712 144 Hz pOLED, ~11 GiB RAM, Goodix touch, UFS). Upstream `common`
+is [marmantion16/hakios-xnu-kernel-avatrn](https://github.com/marmantion16/hakios-xnu-kernel-avatrn)
+@ `0d269efbf986dd29da94c1403024f8aaae60f77a`, derived from `oosexgang/hakios-xnu-kernel`.
+
+Status: **no boot on `eqe` yet**. The hardware baseline, closest ports, UEFI/kernel plan,
+GPU/driver fit and Cargo crate imports are in [docs/eqe-plan.md](docs/eqe-plan.md), with pinned
+reference commits in [docs/eqe-refs.md](docs/eqe-refs.md). Per-phone status is on the
+[iOSOnAnd tracker](https://hackios.appaiproxy.com/device/eqe). All areas remain `unknown`
+until a build, log, photo or video on `eqe` proves them.
+
 ## Licence
 
 Our work is MIT (`LICENSES/preferred/MIT`); what extends Apple's kernel and what came from HakiOS is APSL 2.0
